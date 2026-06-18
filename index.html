@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arte Decorativo CR</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f1ea;
+    color:#1f2933;
+}
+
+nav{
+    background:#1f2933;
+    color:white;
+    padding:18px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+nav h2{
+    margin:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1618220179428-22790b461013");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:140px 20px;
+}
+
+header h1{
+    font-size:58px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:22px;
+}
+
+.boton{
+    display:inline-block;
+    background:#c79a5b;
+    color:white;
+    padding:15px 32px;
+    border-radius:30px;
+    text-decoration:none;
+    margin-top:20px;
+    font-weight:bold;
+}
+
+.boton:hover{
+    background:#a97f43;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:35px;
+}
+
+.texto-centro{
+    text-align:center;
+    font-size:18px;
+    max-width:900px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:28px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.card .contenido{
+    padding:22px;
+}
+
+.precio{
+    color:#c79a5b;
+    font-size:23px;
+    font-weight:bold;
+}
+
+.medidas{
+    background:#1f2933;
+    color:white;
+}
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    color:#1f2933;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.tabla th,
+.tabla td{
+    padding:18px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+.tabla th{
+    background:#c79a5b;
+    color:white;
+}
+
+.contacto{
+    text-align:center;
+    background:#fff;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:22px;
+    right:22px;
+    background:#25D366;
+    color:white;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    text-align:center;
+    line-height:60px;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+@media(max-width:700px){
+    nav{
+        flex-direction:column;
+    }
+
+    nav div{
+        margin-top:12px;
+    }
+
+    header h1{
+        font-size:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Arte Decorativo CR</h2>
+    <div>
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ambientes">Ambientes</a>
+        <a href="#medidas">Medidas</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<header id="inicio">
+    <h1>Arte que transforma espacios</h1>
+    <p>Cuadros decorativos modernos para hogares, oficinas y empresas</p>
+    <a class="boton" href="#catalogo">Ver catálogo</a>
+</header>
+
+<section>
+    <h2 class="titulo">Transforma tus espacios</h2>
+    <p class="texto-centro">
+        Creamos cuadros decorativos elegantes, modernos y personalizados para salas,
+        dormitorios, oficinas, recepciones, consultorios, restaurantes, hoteles y negocios.
+        Dale vida a tus paredes con diseños que combinan estilo, color y personalidad.
+    </p>
+</section>
+
+<section id="catalogo">
+    <h2 class="titulo">Catálogo destacado</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38">
+            <div class="contenido">
+                <h3>Cuadro Moderno</h3>
+                <p>Ideal para salas y espacios contemporáneos.</p>
+                <p class="precio">Desde ₡15.000</p>
+                <a class="boton" href="https://wa.me/50686950911">Consultar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <div class="contenido">
+                <h3>Cuadro Abstracto</h3>
+                <p>Diseños elegantes para ambientes modernos.</p>
+                <p class="precio">Desde ₡20.000</p>
+                <a class="boton" href="https://wa.me/50686950911">Consultar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72">
+            <div class="contenido">
+                <h3>Cuadro Empresarial</h3>
+                <p>Perfecto para oficinas, recepciones y negocios.</p>
+                <p class="precio">Desde ₡25.000</p>
+                <a class="boton" href="https://wa.me/50686950911">Consultar</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="ambientes">
+    <h2 class="titulo">Ambientes que decoramos</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace">
+            <div class="contenido">
+                <h3>Salas</h3>
+                <p>Cuadros que dan calidez y personalidad al hogar.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+            <div class="contenido">
+                <h3>Dormitorios</h3>
+                <p>Arte suave y elegante para espacios de descanso.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2">
+            <div class="contenido">
+                <h3>Oficinas</h3>
+                <p>Diseños profesionales para empresas y negocios.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="medidas" class="medidas">
+    <h2 class="titulo">Medidas disponibles</h2>
+
+    <table class="tabla">
+        <tr>
+            <th>Medida</th>
+            <th>Ideal para</th>
+        </tr>
+        <tr>
+            <td>30x40 cm</td>
+            <td>Escritorios, pasillos y espacios pequeños</td>
+        </tr>
+        <tr>
+            <td>40x60 cm</td>
+            <td>Dormitorios y paredes medianas</td>
+        </tr>
+        <tr>
+            <td>60x60 cm</td>
+            <td>Salas modernas y decoración cuadrada</td>
+        </tr>
+        <tr>
+            <td>60x80 cm</td>
+            <td>Oficinas, salas y habitaciones</td>
+        </tr>
+        <tr>
+            <td>80x120 cm</td>
+            <td>Recepciones, salas amplias y empresas</td>
+        </tr>
+    </table>
+</section>
+
+<section class="contacto" id="contacto">
+    <h2 class="titulo">Solicita tu cuadro personalizado</h2>
+    <p class="texto-centro">
+        Escríbenos por WhatsApp y te ayudamos a elegir el diseño, medida y estilo ideal
+        para tu hogar, oficina o empresa.
+    </p>
+    <a class="boton" href="https://wa.me/50686950911">Escribir por WhatsApp</a>
+</section>
+
+<footer>
+    <p><strong>Arte Decorativo CR</strong></p>
+    <p>Cuadros decorativos para hogar y empresa</p>
+    <p>WhatsApp: 8695-0911 | Costa Rica</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/50686950911">✆</a>
+
+</body>
+</html>
